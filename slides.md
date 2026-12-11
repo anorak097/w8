@@ -103,8 +103,8 @@ color: dark
 <div style="margin-bottom: 10px;">
     <div style="width: 100%; display: flex; box-sizing: border-box;">
         <div style="width: 55%; padding-right: 20px; box-sizing: border-box;">
-            <h2>AI 現今還難以完全取代工程師或是其他專業人士的關鍵原因在於，他即使甚麼都會，但若是提示詞下得不夠清楚，或需求不夠明確，得出來的結果可能不如預期。</h2><br>
-            <div v-click="1"><h1><span style="background:#FFE45E; color:black;">因為有很多你不知道的事</span></h1><br></div><div v-click="2"><h1><span style="background:#FFE45E; color:black;">Python 做 GUI、TensorFlow 模型、串口控制 Arduino</span></h1></div>
+            <h2>AI 現今還難以完全取代工程師或是其他專業人士的關鍵原因在於，它即使什麼都會，但若是提示詞下得不夠清楚，或需求不夠明確，得出來的結果可能不如預期。</h2><br>
+            <div v-click="1"><h1><span style="background:#FFE45E; color:black;">因為有很多你不知道的事</span></h1><br></div><div v-click="2"><h1><span style="background:#FFE45E; color:black;">Python 做 GUI、TensorFlow 模型、序列埠控制 Arduino</span></h1></div>
 		</div>
         <div style="width: 45%; box-sizing: border-box; text-align: center;">
             <img src = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi52RbA-MP8y_gg_uoJuWBpA6vir71rcwcpWUqovWtcx1-pPhQcoFvs-hwQYDkCVEF56KQjVokidAa8-YCYh0jTJzNOls8keTOG7PuzQY9BdHI4jcigcH4PD8SlOrJXTmlV3TvqC02JuLfe/s910/computer_tokui_boy.png">
@@ -201,7 +201,7 @@ color: dark
 ::title::
 
 <h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
-   <span>驗證 AI 的輸出</span><span style="font-size: 2rem; color: gray;">這也是為甚麼仍需要人工參與</span>
+   <span>驗證 AI 的輸出</span><span style="font-size: 2rem; color: gray;">這也是為什麼仍需要人工參與</span>
 </h1>
 
 ::content::
@@ -209,29 +209,13 @@ color: dark
 <div style="margin-bottom: 10px;">
     <div style="width: 100%; display: flex; box-sizing: border-box;">
         <div style="width: 60%; padding-right: 20px; box-sizing: border-box;">
-            <h2>關鍵詞沒下好，或是說不夠全面時，若是 AI 在過程中遇到無法從網路上找到的資訊時，會以 Transfromer 的特性，拼出看起來合理但實際上可能不準確的內容。</h2><br>
-            <div v-click="1"><h1><span style="background:#FFE45E; color:black;">蠻多細節是需要在嘗試中學習，而不會在文獻中出現</span></h1><br></div>
+            <h2>關鍵詞沒下好，或是說不夠全面時，若是 AI 在過程中遇到無法從網路上找到的資訊時，會<span style="background:#FFE45E; color:black;">以 Transformer 的特性</span>，拼出看起來合理但實際上可能不準確的內容，也就是所謂的 <span style="background:#FFE45E; color:black;">AI 幻覺 (AI Hallucination)</span>。</h2><br>
+			<h2 v-click="1">除了 AI 幻覺，大型語言模型在<span style="background:#FFE45E; color:black;">處理上下文</span>時也容易產生誤差，好比說前幾天和 AI 討論過的內容，在後續的對話中可能被遺忘或誤解，這也是為什麼 AI 即使能幫工程師省下不少時間，工程師也有可能比之前累。</h2>
 		</div>
         <div style="width: 40%; box-sizing: border-box; text-align: center;">
             <img src = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfCCzxPKcj_LFrE3HIQRl8SkS3qPueFNxrq0SGXaISENaXOrSEmWOzMq4m1TBT5Tcsu3r6VCuz8s4X6fpLEfbfPa83JV1ldI8zvxgkmfo126N_5WgolS3JWVCPx69uEpwiAMeCR9law3p1/s800/ai_search.png">
             大型語言模型會依據網路上現有的資訊，拼湊出看起來合理的內容，但不一定正確
 		</div>
-	</div>
-</div>
-
----
-transition: slide-left
-layout: iframe-right
-url: https://en.wikipedia.org/wiki/AI_slop
-color: dark
----
-
-<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold; ">
-   <span>AI slop</span><br><span style="font-size: 2rem; color: gray;">AI 時代下的副產物</span>
-</h1>
-<div style="margin-bottom: 10px;">
-    <div style="width: 100%; display: flex; box-sizing: border-box;">
-        <h2><span style="background:#FFE45E; color:black;">AI slop</span> (AI 垃圾內容) 是指利用生成式 AI 大量產出、品質低落且缺乏實質價值的內容。<br>換個角度來看，它可說是生成式 AI 降低創作門檻後，隨之而來的副產物。</h2>
 	</div>
 </div>
 
@@ -260,3 +244,28 @@ color: dark
 		</div>
 	</div>
 </div>
+
+---
+transition: slide-left
+layout: iframe-right
+url: https://en.wikipedia.org/wiki/AI_slop
+color: dark
+---
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold; ">
+   <span>AI slop</span><br><span style="font-size: 2rem; color: gray;">AI 時代下的副產物</span>
+</h1>
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <h2><span style="background:#FFE45E; color:black;">AI slop</span> (AI 垃圾內容) 是指利用生成式 AI 大量產出、品質低落且缺乏實質價值的內容。<br>換個角度來看，它可說是生成式 AI 降低創作門檻後，隨之而來的副產物。</h2>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: iframe-right
+url: https://en.wikipedia.org/wiki/PHP2Shell
+color: dark
+---
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold; "> <span>AI 帶來的影響</span><br><span style="font-size: 2rem; color: gray;">AI 帶來的其他副產物</span> </h1> <div style="margin-bottom: 10px;"> <div style="width: 100%; display: flex; box-sizing: border-box;"> <h2>2026 年 10 月，研究人員藉助 AI 找出 <span style="background:#FFE45E; color:black;">PHP</span> 核心的兩個重大漏洞（PHP2Shell）。PHP 支撐著<span style="background:#FFE45E; color:black;">全球約七成的網站</span>，各國政府與企業因此緊急修補，部分網站一度下線。這正是 AI 負面影響的例證之一。</h2> </div> </div>
